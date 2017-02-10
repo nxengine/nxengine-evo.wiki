@@ -1,0 +1,6 @@
+* Download [english Cave Story](http://www.cavestory.org/downloads/cavestoryen.zip) and unpack.
+* Copy extract and nx binaries from sourctree bin/ directory to unpacked Cave Story directory.
+* On Windows only: copy all .dll's from win32/ext/runtime/x86 or win32/ext/runtime/x64 (based on the nx version) to the unpacked Cave Story directory.
+* Copy data/ folder, font.ttf, smallfont.bmp, sprites.sif and tilekey.dat to the unpacked Cave Story directory.
+* Run extract. Check that if finishes it's work without errors.
+* Run nx and enjoy!
