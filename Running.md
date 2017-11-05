@@ -5,3 +5,7 @@
 * Copy data/ folder to the unpacked Cave Story directory.
 * Run extract (from terminal/cmd). Check that it finishes without errors.
 * Run nx and enjoy!
+
+
+For "New" music support copy over Ogg (and rename to ogg) folder from CS+ to data.
+For "Remastered" music support copy over Ogg11 folder from CS+ to data.
