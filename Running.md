@@ -7,5 +7,5 @@
 * Run nx and enjoy!
 
 
-For "New" music support copy over Ogg (and rename to ogg) folder from CS+ to data.
+For "New" music support copy over Ogg folder from CS+ to data.
 For "Remastered" music support copy over Ogg11 folder from CS+ to data.
