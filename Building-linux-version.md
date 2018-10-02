@@ -4,10 +4,11 @@
 * SDL2-devel
 * SDL2_ttf-devel
 * libpng-devel
+* SDL2_mixer-devel
 
 # building
 ```
-git clone https://github.com/isage/nxengine-evo
+git clone https://github.com/nxengine/nxengine-evo
 cd nxengine-evo
 mkdir build
 cd build
