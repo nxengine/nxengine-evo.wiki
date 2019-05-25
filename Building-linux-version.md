@@ -6,7 +6,7 @@
 * libpng-devel
 * SDL2_mixer-devel
 
-The following should be run in terminal to install/update the software and libraries needed for building
+The following should be run in terminal to install/update the software and libraries needed for building (using apt, which is easier to use on Debian and Ubuntu based systems):
 ```
 sudo apt install build-essential libpng-dev make cmake cmake-data git libsdl2-dev libsdl2-doc libsdl2-gfx-dev libsdl2-gfx-doc libsdl2-image-dev libsdl2-mixer-dev libsdl2-net-dev libsdl2-ttf-dev -y -qq
 ```
