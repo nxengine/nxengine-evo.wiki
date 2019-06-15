@@ -3,7 +3,7 @@
 
 # Building
 
-* Open provided msvc solution win32/nx.sln
+* Open provided msvc solution nx.sln
 * Choose configuration/platform
 * Build solution
 
