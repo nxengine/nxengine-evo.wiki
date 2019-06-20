@@ -6,7 +6,9 @@ To install the new package, run:
 sudo snap install nxengine-evo
 ```
 
-To migrate your settings and saved games, you can run the following:
+To migrate your settings and saved games, you need to run `nxengine-evo` at least once. 
+
+Then you can run the following:
 
 ```bash
 # Warning: this will override existing settings (if any) in `nxengine-evo`
