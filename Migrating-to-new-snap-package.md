@@ -9,7 +9,9 @@ sudo snap install nxengine-evo
 To migrate your settings and saved games, you can run the following:
 
 ```bash
-cp -r ~/snap/cavestory/current/.local/share/nxengine/ \
+# Warning: this will override existing settings (if any) in `nxengine-evo`
+rm -r ~/snap/nxengine-evo/current/.local/share/nxengine
+cp -r ~/snap/cavestory/current/.local/share/nxengine \
    ~/snap/nxengine-evo/current/.local/share/nxengine
 ```
 
