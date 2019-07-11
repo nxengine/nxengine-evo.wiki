@@ -1,4 +1,4 @@
-# requirements
+# Requirements
 * xcode
 * homebrew
 * git (from homebrew)
@@ -8,7 +8,7 @@
 * libpng (from homebrew)
 * sdl2_mixer (from homebrew)
 
-# building
+# Building
 ```
 git clone https://github.com/nxengine/nxengine-evo
 cd nxengine-evo
@@ -18,4 +18,4 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-Produced binaries are in bin/ folder of sourcetree
+Produced binaries are in the `bin/` folder.
