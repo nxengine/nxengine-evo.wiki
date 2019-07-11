@@ -8,6 +8,8 @@
 * libpng (from homebrew)
 * sdl2_mixer (from homebrew)
 
+To build on Macintosh, you'll need to be running macOS High Sierra (10.13) or newer.
+
 # Building
 ```
 git clone https://github.com/nxengine/nxengine-evo
