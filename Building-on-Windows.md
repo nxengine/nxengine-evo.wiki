@@ -1,9 +1,8 @@
 # Minimum Requirements
-* Visual Studio 2010 (*and above*)
+* Visual Studio 2010 [or newer](https://visualstudio.microsoft.com/vs/community/)
 
 # Building
-
-* Open provided msvc solution nx.sln
+* Open the provided solution file, `nx.sln`
 * Choose configuration/platform
 * Build solution
 
