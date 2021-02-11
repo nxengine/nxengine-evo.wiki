@@ -7,6 +7,7 @@
 * sdl2_ttf (from homebrew)
 * libpng (from homebrew)
 * sdl2_mixer (from homebrew)
+* sdl2_image (from homebrew)
 
 To build on Macintosh, you'll need to be running macOS High Sierra (10.13) or newer.
 
