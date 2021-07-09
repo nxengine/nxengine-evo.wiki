@@ -24,3 +24,11 @@ make
 ```
 
 Look in the `/bin` folder for the compiled binaries, and the `/data` folder for additional data files.
+
+Then, extract the assets from [Doukutsu.exe](https://www.cavestory.org/downloads/cavestoryen.zip) (Aeon Genesis version). Copy all contents of the `data` folder into the `nxengine-evo/data` and put
+Doukutsu.exe into the project directory (`nxengine-evo`). Finally, in the project directory run
+```
+./build/nxextract
+cd build
+sudo make install
+```
