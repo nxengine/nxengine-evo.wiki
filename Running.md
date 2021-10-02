@@ -1,4 +1,4 @@
-* Download [the fan translation](http://www.cavestory.org/downloads/cavestoryen.zip) and unzip it
+* Download [the fan translation](https://github.com/nxengine/translations) and unzip it
 * Build nxengine for whatever platform you're on
 * Copy the following into the unzipped Cave Story directory:
   * The `extract` and `nx` binaries (located in the `bin` folder)
