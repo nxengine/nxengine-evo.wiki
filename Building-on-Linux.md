@@ -21,14 +21,48 @@ mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
 make
+cd ..
 ```
 
-Look in the `/bin` folder for the compiled binaries, and the `/data` folder for additional data files.
+The compiled binaries `nxengine-evo` and `nxextract` should now be in the `build/` directory.
 
-Then, extract the assets from [Doukutsu.exe](https://www.cavestory.org/downloads/cavestoryen.zip) (Aeon Genesis version). Copy all contents of the `data` folder into the `nxengine-evo/data` and put
-Doukutsu.exe into the project directory (`nxengine-evo`). Finally, in the project directory run
+Then, extract the assets from [cavestoryen.zip](https://www.cavestory.org/downloads/cavestoryen.zip) (Aeon Genesis version).
+Copy all contents of the `data` folder into the `nxengine-evo/data` and put Doukutsu.exe into the project directory (`nxengine-evo`).
+Finally, in the project directory run
+
 ```
 ./build/nxextract
 cd build
 sudo make install
 ```
+
+## Portable mode
+
+By default, nxengine-evo looks for data files in `PREFIX/share/nxengine/` (typically `/usr/share/nxengine` or `/usr/local/share/nxengine`).
+It also has a "portable" position-independent mode that makes nxengine to look for data files relative to the binary.
+The AppImage uses portable mode to enable nxengine-evo to look for data files inside the AppImage instead of relative to `/`.
+
+You can also use portable mode to build nxengine-evo self-contained in a directory.
+Add `-DPORTABLE=ON` to CMake's build-time options to enable it:
+
+```diff
+  git clone https://github.com/nxengine/nxengine-evo
+  cd nxengine-evo
+  mkdir build
+  cd build
+- cmake -DCMAKE_BUILD_TYPE=Release ..
++ cmake -DCMAKE_BUILD_TYPE=Release -DPORTABLE=ON ..
+  make
+  cd ..
+```
+
+Now, extract the data files from cavestoryen.zip as usual and run nxextract.
+Instead of `make install`, you can copy the binary and data files to a new self-contained directory:
+
+```
+./build/nxextract
+mkdir dest
+cp -r build/nxengine-evo data dest/
+```
+
+Now you can run nxengine-evo directly from this self-contained directory that only contains the binary and data files.
