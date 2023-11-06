@@ -27,11 +27,17 @@ cd ..
 The compiled binaries `nxengine-evo` and `nxextract` should now be in the `build/` directory.
 
 Then, extract the assets from [cavestoryen.zip](https://www.cavestory.org/downloads/cavestoryen.zip) (Aeon Genesis version).
-Copy all contents of the `data` folder into the `nxengine-evo/data` and put Doukutsu.exe into the project directory (`nxengine-evo`).
-Finally, in the project directory run
+Copy all contents of the `data` folder into the `data/` and put Doukutsu.exe into the project directory (`nxengine-evo`), then run nxextract to get data out of the .exe file:
 
 ```
+unzip cavestoryen.zip
+cp -r CaveStory/Doukutsu.exe CaveStory/data ./
 ./build/nxextract
+```
+
+Finally, in the project directory run:
+
+```
 cd build
 sudo make install
 ```
@@ -57,10 +63,16 @@ Add `-DPORTABLE=ON` to CMake's build-time options to enable it:
 ```
 
 Now, extract the data files from cavestoryen.zip as usual and run nxextract.
+
+```
+unzip cavestoryen.zip
+cp -r CaveStory/Doukutsu.exe CaveStory/data ./
+./build/nxextract
+```
+
 Instead of `make install`, you can copy the binary and data files to a new self-contained directory:
 
 ```
-./build/nxextract
 mkdir dest
 cp -r build/nxengine-evo data dest/
 ```
