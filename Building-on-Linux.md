@@ -52,14 +52,13 @@ You can also use portable mode to build nxengine-evo self-contained in a directo
 Add `-DPORTABLE=ON` to CMake's build-time options to enable it:
 
 ```diff
-  git clone https://github.com/nxengine/nxengine-evo
-  cd nxengine-evo
-  mkdir build
-  cd build
-- cmake -DCMAKE_BUILD_TYPE=Release ..
-+ cmake -DCMAKE_BUILD_TYPE=Release -DPORTABLE=ON ..
-  make
-  cd ..
+git clone https://github.com/nxengine/nxengine-evo
+cd nxengine-evo
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release -DPORTABLE=ON ..
+make
+cd ..
 ```
 
 Now, extract the data files from cavestoryen.zip as usual and run nxextract.
