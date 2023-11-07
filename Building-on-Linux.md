@@ -24,6 +24,8 @@ make
 cd ..
 ```
 
+You can speed up the compilation process by adding `-j n` to the `make`, where `n` is the number of parallel jobs to run. You can use `nproc` to find out how many cores your computer has. `make -j $(nproc)` will run make with as many parallel jobs as you have cores.
+
 The compiled binaries `nxengine-evo` and `nxextract` should now be in the `build/` directory.
 
 Then, extract the assets from [cavestoryen.zip](https://www.cavestory.org/downloads/cavestoryen.zip) (Aeon Genesis version).
